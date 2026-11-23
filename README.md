@@ -11,4 +11,6 @@
 - Reverese Array
 - Binary Search Algorithm
 - Second largest element
+- Bubble Sort
+- Selection Sort
 ```
