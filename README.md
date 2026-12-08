@@ -9,8 +9,7 @@
 - Smallest Element In Array
 - Linear Search Algorithm
 - Reverese Array
-- Binary Search Algorithm
+- Searching
 - Second largest element
-- Bubble Sort
-- Selection Sort
+- Sorting
 ```
